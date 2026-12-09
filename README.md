@@ -24,9 +24,9 @@ AI tools were used to help prepare the slides, the example code and the speaker 
 
 ## Links
 
-- **GitHub repository (73840):** https://github.com/vistula-team-project-73840/presentation-javalin-testing-cicd
-- **GitHub repository (73824):** https://github.com/vistula-team-project-73824/presentation-javalin-testing-cicd
-- **YouTube recording:** PASTE_YOUTUBE_LINK_HERE
+- **GitHub repository (73840):** https://github.com/vistula-team-project-73840/technical-presentation
+- **GitHub repository (73824):** https://github.com/vistula-team-project-73824/Technical-Presentation-Team-Project-IT
+- **YouTube recording:** https://youtu.be/J4psA0m5ZQw
 - **PowerPoint:** [presentation.pptx](presentation.pptx) – editable slides with full speaker notes
 - **PowerPoint (direct link):** https://github.com/vistula-team-project-73840/presentation-javalin-testing-cicd/blob/main/presentation.pptx
 
